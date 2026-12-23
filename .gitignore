@@ -1,0 +1,6 @@
+# Temporary image-generation files
+images/_tmp/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
